@@ -1,0 +1,11 @@
+# Never commit participant data or model outputs
+Data/
+*.sav
+*.xlsx
+*.csv
+*.rds
+*.RData
+*.rda
+.Rhistory
+.Rproj.user/
+.DS_Store
